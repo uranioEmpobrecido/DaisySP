@@ -76,7 +76,7 @@ void Particle::SetRandomFreq(float freq)
 
 void Particle::SetDensity(float density)
 {
-    density_ = fclamp(density * .3f, 0.f, 1.f);
+    density_ = fclamp(density, 0.f, 1.f);
 }
 
 void Particle::SetGain(float gain)
